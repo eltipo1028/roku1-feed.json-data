@@ -1,0 +1,5485 @@
+{
+  "providerName": "DeTodoPelículas",
+  "siteUrl": "https://detodopeliculas.nu/",
+  "language": "es-419",
+  "lastUpdated": "2026-12-14T23:18:33Z",
+  "rokuConfig": {
+    "theme": {
+      "backgroundColor": "#0A0A0A",
+      "surfaceColor": "#161616",
+      "accentColor": "#E50914",
+      "textColor": "#F5F5F5",
+      "mutedTextColor": "#9A9A9A"
+    },
+    "endpoints": {
+      "search": "https://detodopeliculas.nu/wp-json/dooplay/search/?keyword={query}&v2=1",
+      "hdReleases": "https://detodopeliculas.nu/wp-json/dtp/v1/estreno-hd",
+      "catalogPool": "https://detodopeliculas.nu/wp-content/uploads/dtp-quever/pool.json",
+      "recommendations": "https://detodopeliculas.nu/wp-content/cache/dtp-reco/{id}.json"
+    },
+    "navigation": [
+      {
+        "label": "Inicio",
+        "url": "https://detodopeliculas.nu/"
+      },
+      {
+        "label": "Películas",
+        "url": "https://detodopeliculas.nu/pelicula/"
+      },
+      {
+        "label": "Series",
+        "url": "https://detodopeliculas.nu/ver/serie/"
+      },
+      {
+        "label": "Anime",
+        "url": "https://detodopeliculas.nu/ver/anime/"
+      },
+      {
+        "label": "Géneros",
+        "url": "https://detodopeliculas.nu/generos/"
+      },
+      {
+        "label": "Próximamente",
+        "url": "https://detodopeliculas.nu/proximos-estrenos/"
+      },
+      {
+        "label": "Mi lista",
+        "url": "https://detodopeliculas.nu/mi-lista/?v2=Fx7vK2pent"
+      },
+      {
+        "label": "Contacto",
+        "url": "https://detodopeliculas.nu/contacto/"
+      }
+    ]
+  },
+  "featuredHero": [
+    {
+      "id": "el-senor-de-los-anillos-los-anillos-de-poder",
+      "position": 1,
+      "title": "El señor de los anillos: Los anillos de poder",
+      "type": "series",
+      "year": null,
+      "rating": 7.3,
+      "genres": [
+        "Acción",
+        "Aventura"
+      ],
+      "description": "En un mundo donde la tranquilidad es solo un recuerdo lejano, un grupo de valientes personajes se prepara para enfrentar el renacimiento de la maldad en…",
+      "url": "https://detodopeliculas.nu/serie/el-senor-de-los-anillos-los-anillos-de-poder/",
+      "logo": "https://image.tmdb.org/t/p/w500/hRHt7Lr7qttcbo3gnGf8lRsm8m.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/suvlZfDAoq5vfVUrfb468KJhFlL.jpg",
+      "trailerYoutubeId": "8wWVL4O4FLs",
+      "trailerUrl": "https://www.youtube.com/watch?v=8wWVL4O4FLs"
+    },
+    {
+      "id": "violent-night-2-2026",
+      "position": 2,
+      "title": "Violent Night 2",
+      "type": "movie",
+      "year": 2026,
+      "rating": 6.9,
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "description": "En un mundo donde la violencia y la acción llegan a su punto máximo, llega la hora de la revancha. \"Violent Night 2\" (2026) es la…",
+      "url": "https://detodopeliculas.nu/pelicula/violent-night-2-2026/",
+      "logo": "https://image.tmdb.org/t/p/w500/wnzXa6F0seWlzF2ru4mv73WDplN.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+      "trailerYoutubeId": "q56g6iwKgxo",
+      "trailerUrl": "https://www.youtube.com/watch?v=q56g6iwKgxo"
+    },
+    {
+      "id": "dragon-ball-super-beerus",
+      "position": 3,
+      "title": "Dragon Ball Super: Beerus",
+      "type": "series",
+      "year": null,
+      "rating": 9.7,
+      "genres": [
+        "Acción",
+        "Animación"
+      ],
+      "description": "Una versión renovada que lleva la emoción de Dragon Ball Super a otro nivel, ofreciendo a los fans una experiencia más cercana al manga original de Akira Toriyama. La…",
+      "url": "https://detodopeliculas.nu/serie/dragon-ball-super-beerus/",
+      "logo": "https://image.tmdb.org/t/p/w500/naD7iHNC4eFxcnpNnD0x43IYDmg.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+      "trailerYoutubeId": "W-4klThpoco",
+      "trailerUrl": "https://www.youtube.com/watch?v=W-4klThpoco"
+    },
+    {
+      "id": "high-potential-detective-inesperada",
+      "position": 4,
+      "title": "High Potential: Detective Inesperada",
+      "type": "series",
+      "year": null,
+      "rating": 8.1,
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "description": "En un mundo donde la lógica y la intuición se entrelazan, Morgan, una madre soltera con un don único, se encuentra en el centro de una…",
+      "url": "https://detodopeliculas.nu/serie/high-potential-detective-inesperada/",
+      "logo": "https://image.tmdb.org/t/p/w500/v5qq1wm1K1ukM77DughAopLdSMm.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yVP12H81dwaay5B7GVqgO893q2c.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/49FrRidGiaL2Ui7bJmeDPdGshd4.jpg",
+      "trailerYoutubeId": "WwxWpaAIic0",
+      "trailerUrl": "https://www.youtube.com/watch?v=WwxWpaAIic0"
+    },
+    {
+      "id": "ebenezer-los-fantasmas-de-navidad-2026",
+      "position": 5,
+      "title": "Ebenezer: Los fantasmas de Navidad",
+      "type": "movie",
+      "year": 2026,
+      "rating": null,
+      "genres": [
+        "Comedia",
+        "Fantasía"
+      ],
+      "description": "Si buscas una escapada navideña que te arrancará una sonrisa mientras te transporta a un mundo mágico, esta nueva propuesta cinematográfica de 2026 es justo lo…",
+      "url": "https://detodopeliculas.nu/pelicula/ebenezer-los-fantasmas-de-navidad-2026/",
+      "logo": "https://image.tmdb.org/t/p/w500/fCsOudBWGugKHf6iqisB5sEg6jP.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wmuMZrelOQBAN2KlA30yOIeIUJl.jpg",
+      "trailerYoutubeId": "IM9WKWE3jXc",
+      "trailerUrl": "https://www.youtube.com/watch?v=IM9WKWE3jXc"
+    },
+    {
+      "id": "fool-night",
+      "position": 6,
+      "title": "Fool Night",
+      "type": "series",
+      "year": null,
+      "rating": 9.0,
+      "genres": [
+        "Animación",
+        "Ciencia ficción"
+      ],
+      "description": "En un mundo sumido en la oscuridad, donde la humanidad ha dejado de ser humana para convertirse en plantas productoras de oxígeno, la desesperación lleva a…",
+      "url": "https://detodopeliculas.nu/serie/fool-night/",
+      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+      "trailerYoutubeId": "oK8gUICoN0Q",
+      "trailerUrl": "https://www.youtube.com/watch?v=oK8gUICoN0Q"
+    },
+    {
+      "id": "tulsa-king",
+      "position": 7,
+      "title": "Tulsa King",
+      "type": "series",
+      "year": null,
+      "rating": 8.3,
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "description": "\"La libertad es un lujo que pocos pueden permitirse, pero para Dwight Manfredi, después de 25 años detrás de rejas, era un sueño a punto de…",
+      "url": "https://detodopeliculas.nu/serie/tulsa-king/",
+      "logo": "https://image.tmdb.org/t/p/w500/gZ4nvRFjJZXswKlsD5zCFpHBXv4.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yzRnj5GMZEjiW9xTGkz8cVNyzH9.jpg",
+      "trailerYoutubeId": "jMu2gASoUq8",
+      "trailerUrl": "https://www.youtube.com/watch?v=jMu2gASoUq8"
+    },
+    {
+      "id": "omega-2026",
+      "position": 8,
+      "title": "Omega",
+      "type": "movie",
+      "year": 2026,
+      "rating": 5.6,
+      "genres": [
+        "Acción",
+        "Aventura"
+      ],
+      "description": "Una ola devastadora arrasa la costa y deja a Raven como la única sobreviviente, pero su suerte empeora cuando la autoridad la destierra a una isla…",
+      "url": "https://detodopeliculas.nu/pelicula/omega-2026/",
+      "logo": "https://image.tmdb.org/t/p/w500/1SxGCVjPOUP17gABX3G7MfQ4ZQ1.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "trailerYoutubeId": null,
+      "trailerUrl": null
+    },
+    {
+      "id": "sket-dance",
+      "position": 9,
+      "title": "SKET DANCE",
+      "type": "series",
+      "year": null,
+      "rating": 6.5,
+      "genres": [
+        "Animación",
+        "Comedia"
+      ],
+      "description": "Una trama que combina humor, acción y camaradería te espera desde el primer minuto, cuando el club de estudiantes de bachillerato se lanza a resolver problemas…",
+      "url": "https://detodopeliculas.nu/serie/sket-dance/",
+      "logo": null,
+      "backdrop": "https://image.tmdb.org/t/p/w1280/svKHpqtqh8yv7FrIQmIrTQTTyrR.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wYMBMX3s6X3aCTifAIrLRxR5A3f.jpg",
+      "trailerYoutubeId": null,
+      "trailerUrl": null
+    },
+    {
+      "id": "american-horror-story",
+      "position": 10,
+      "title": "American Horror Story",
+      "type": "series",
+      "year": null,
+      "rating": 8.1,
+      "genres": [
+        "Ciencia ficción",
+        "Drama"
+      ],
+      "description": "Desde el primer episodio sentirás la curiosidad de descubrir una historia nueva que se reinventa en cada temporada, manteniendo la esencia que la une a todas.…",
+      "url": "https://detodopeliculas.nu/serie/american-horror-story/",
+      "logo": "https://image.tmdb.org/t/p/w500/tmv5tDVDD61wFQgqHm3zfSEVBCx.svg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
+      "trailerYoutubeId": "OmP_SnZrfpI",
+      "trailerUrl": "https://www.youtube.com/watch?v=OmP_SnZrfpI"
+    },
+    {
+      "id": "la-nueva-focker-2026",
+      "position": 11,
+      "title": "La nueva Focker",
+      "type": "movie",
+      "year": 2026,
+      "rating": 7.6,
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "description": "La familia Focker sigue siendo la atracción principal en la comedia más esperada del año, \"La Nueva Focker\" (2026), una obra de arte cinematográfica que promete…",
+      "url": "https://detodopeliculas.nu/pelicula/la-nueva-focker-2026/",
+      "logo": "https://image.tmdb.org/t/p/w500/c78j61oS7HDKU6Dglvs2xXHH1iR.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iU2XxFhMxC5Z2gOPASkRmtuDjJQ.jpg",
+      "trailerYoutubeId": "SUDFrAXT4b8",
+      "trailerUrl": "https://www.youtube.com/watch?v=SUDFrAXT4b8"
+    },
+    {
+      "id": "edens-zero",
+      "position": 12,
+      "title": "Edens Zero",
+      "type": "series",
+      "year": null,
+      "rating": 7.6,
+      "genres": [
+        "Acción",
+        "Animación"
+      ],
+      "description": "En medio de la inmensidad del cosmos, un joven solitario con la increíble habilidad de manipular la gravedad se lanza a una épica travesía en busca…",
+      "url": "https://detodopeliculas.nu/serie/edens-zero/",
+      "logo": "https://image.tmdb.org/t/p/w500/tWcHryFQpFL1JMuyFZzEKklnzTv.png",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1c1SDpDayNCr4EkC6dQH7Eun4BR.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2sJPpcEd83mILobIlDG1Jexu9bj.jpg",
+      "trailerYoutubeId": "wdBuyCf2fI8",
+      "trailerUrl": "https://www.youtube.com/watch?v=wdBuyCf2fI8"
+    }
+  ],
+  "categories": [
+    {
+      "id": "tendencias-pel",
+      "title": "Tendencias · Películas",
+      "layout": "ranked_poster",
+      "viewAllUrl": "https://detodopeliculas.nu/pelicula/",
+      "itemCount": 16,
+      "items": [
+        {
+          "id": "los-juegos-del-hambre-amanecer-en-la-cosecha-2026",
+          "title": "Los Juegos del Hambre: Amanecer en la cosecha (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/nijGyrqQbDhSGss4uugQokvBAsG.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 1
+        },
+        {
+          "id": "yo-soy-rocky-2026",
+          "title": "Yo Soy Rocky (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/yo-soy-rocky-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 2
+        },
+        {
+          "id": "pacifico-2026",
+          "title": "Pacífico (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/pacifico-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/nB1Hq2Gz8Q5lUQAGDHNdXbyfoIF.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 3
+        },
+        {
+          "id": "hechizo-bienvenidos-a-hexe-2026",
+          "title": "Hechizo: Bienvenidos a Hexe (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/hechizo-bienvenidos-a-hexe-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 4
+        },
+        {
+          "id": "hope-el-primer-impacto-2026",
+          "title": "Hope: El primer impacto (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/hope-el-primer-impacto-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/hHPIefotew38oJm3YCJPAzpi26c.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 5
+        },
+        {
+          "id": "el-bosque-salvaje-wildwood-2026",
+          "title": "El Bosque Salvaje: Wildwood (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-bosque-salvaje-wildwood-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/s1LNLz3bdDfdjt67YdXXmTPtcp2.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 6
+        },
+        {
+          "id": "ghost-soldier-2026",
+          "title": "Ghost Soldier (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/ghost-soldier-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 7
+        },
+        {
+          "id": "mision-bolsa-magica-2026",
+          "title": "Misión bolsa mágica (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/mision-bolsa-magica-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/1mgZyHcwrUwS8MjhL4YllbAysTe.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 8
+        },
+        {
+          "id": "clayface-2026",
+          "title": "Clayface (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/clayface-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/ccS3RFeFRlmk54Q9RQ4lyz36ip8.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 9
+        },
+        {
+          "id": "spider-man-un-nuevo-dia-2026",
+          "title": "Spider-Man: Un nuevo día (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/spider-man-un-nuevo-dia-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 10
+        },
+        {
+          "id": "man-of-war-2026",
+          "title": "Man of War (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/man-of-war-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/vt0RqHlqfUzeiBEVQvp43yY2076.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 11
+        },
+        {
+          "id": "breeder-2026",
+          "title": "Breeder (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/breeder-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 12
+        },
+        {
+          "id": "dunhuang-warriors-2026",
+          "title": "Dunhuang Warriors (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/dunhuang-warriors-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/zIzru6pQiHi9FNWZ4W3Gx2a9uor.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 13
+        },
+        {
+          "id": "november-1963-2026",
+          "title": "November 1963 (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/november-1963-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 14
+        },
+        {
+          "id": "godzilla-minus-zero-2026",
+          "title": "Godzilla Minus Zero (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/godzilla-minus-zero-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/xvf82pZhcoiRTktrRYXcgN1sZn6.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 15
+        },
+        {
+          "id": "digger-2026",
+          "title": "Digger (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/digger-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "id": "tendencias-ser",
+      "title": "Tendencias · Series",
+      "layout": "ranked_poster",
+      "viewAllUrl": "https://detodopeliculas.nu/ver/serie/",
+      "itemCount": 16,
+      "items": [
+        {
+          "id": "12-12-12",
+          "title": "12 12 12",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/12-12-12/",
+          "poster": "https://image.tmdb.org/t/p/w500/nCl5TZIKuQY1QuWnCyyN9fzxV7z.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 1
+        },
+        {
+          "id": "tierra-de-mafiosos",
+          "title": "Tierra de Mafia",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/tierra-de-mafiosos/",
+          "poster": "https://image.tmdb.org/t/p/w500/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 2
+        },
+        {
+          "id": "blade-runner-2099-2026",
+          "title": "Blade Runner 2099 (2026)",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/blade-runner-2099-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/hr5aLuCdLC5X423c9G1pPkWR6Ud.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 3
+        },
+        {
+          "id": "percy-jackson-y-los-dioses-del-olimpo",
+          "title": "Percy Jackson y los dioses del Olimpo",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/percy-jackson-y-los-dioses-del-olimpo/",
+          "poster": "https://image.tmdb.org/t/p/w500/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 4
+        },
+        {
+          "id": "tracker",
+          "title": "Tracker: Buscador de recompensas",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/tracker/",
+          "poster": "https://image.tmdb.org/t/p/w500/5PXqBrCQ0FdDDtFCVhUyLDSwZYF.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 5
+        },
+        {
+          "id": "dexter-resurreccion",
+          "title": "Dexter: Resurrección",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/dexter-resurreccion/",
+          "poster": "https://image.tmdb.org/t/p/w500/fORqf1CdugrD5oHnGYL24VZktFQ.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 6
+        },
+        {
+          "id": "the-kardashians",
+          "title": "The Kardashians",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/the-kardashians/",
+          "poster": "https://image.tmdb.org/t/p/w500/bBASCWaCKj5jdzNoXIFCSb4zEDj.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 7
+        },
+        {
+          "id": "gordon",
+          "title": "Gordon",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/gordon/",
+          "poster": "https://image.tmdb.org/t/p/w500/wzY5EjF8X1plKUWHwIRW6eNCqFU.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 8
+        },
+        {
+          "id": "la-ley-y-el-orden-unidad-de-victimas-especiales",
+          "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-ley-y-el-orden-unidad-de-victimas-especiales/",
+          "poster": "https://image.tmdb.org/t/p/w500/zvQDigyHIZMKWT8QciLn9xFtGAc.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 9
+        },
+        {
+          "id": "rivales",
+          "title": "Rivales",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/rivales/",
+          "poster": "https://image.tmdb.org/t/p/w500/lqHG7Rd3X8JyfiiicNdZUiX2HFo.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 10
+        },
+        {
+          "id": "los-elegidos",
+          "title": "Los elegidos",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/los-elegidos/",
+          "poster": "https://image.tmdb.org/t/p/w500/sADRlqLn9na8p7S1mLWMOU04uit.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 11
+        },
+        {
+          "id": "somos-asi",
+          "title": "Somos así",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/somos-asi/",
+          "poster": "https://image.tmdb.org/t/p/w500/p9dfUH3jSgdpVzrwdGZtBG1TADS.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 12
+        },
+        {
+          "id": "loki",
+          "title": "Loki",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/loki/",
+          "poster": "https://image.tmdb.org/t/p/w500/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 13
+        },
+        {
+          "id": "el-problema-de-los-3-cuerpos",
+          "title": "El problema de los 3 cuerpos",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/el-problema-de-los-3-cuerpos/",
+          "poster": "https://image.tmdb.org/t/p/w500/6Dc9mMl083cVpNknWzALCw7JYPH.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 14
+        },
+        {
+          "id": "visionquest-2026",
+          "title": "VisionQuest (2026)",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/visionquest-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/xK27l5uwaVyZSlENWnmLlWwDQNS.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 15
+        },
+        {
+          "id": "trinity",
+          "title": "Trinity",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/trinity/",
+          "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "id": "pr-ximos-estrenos",
+      "title": "Próximos Estrenos",
+      "layout": "upcoming",
+      "viewAllUrl": "https://detodopeliculas.nu/proximos-estrenos/",
+      "itemCount": 18,
+      "items": [
+        {
+          "id": "jumanji-open-world-2026",
+          "title": "Jumanji: Open World (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/jumanji-open-world-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/07/aUJg1QoAenZ7GodF38OrfyiOtKu.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-10",
+          "releaseDateText": "10 dic 2026"
+        },
+        {
+          "id": "el-debut-2026",
+          "title": "El Debut (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-debut-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/09/heJUue5EBWExxsLs2q37RNent8f.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-10",
+          "releaseDateText": "10 dic 2026"
+        },
+        {
+          "id": "duna-parte-tres-2026",
+          "title": "Duna: Parte tres (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/duna-parte-tres-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/04/ceKywESF1WPVlfdYRTrvZbTkSXV.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-16",
+          "releaseDateText": "16 dic 2026"
+        },
+        {
+          "id": "avengers-doomsday-2026",
+          "title": "Avengers: Doomsday (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/avengers-doomsday-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/04/rQKabpeIewLLNStFr3anEXI0xqu.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-16",
+          "releaseDateText": "16 dic 2026"
+        },
+        {
+          "id": "angry-birds-3-la-pelicula-2026",
+          "title": "Angry Birds 3: La Película (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/angry-birds-3-la-pelicula-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/07/oxaW6X3xohnzdFSBKCrCjRDckMe.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-23",
+          "releaseDateText": "23 dic 2026"
+        },
+        {
+          "id": "harry-potter-2026",
+          "title": "Harry Potter (2026)",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/harry-potter-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/04/SJCnXVBJZh7X7ePLt6XMp6TZAj.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-25",
+          "releaseDateText": "25 dic 2026"
+        },
+        {
+          "id": "werwulf-2026",
+          "title": "Werwulf (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/werwulf-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/07/qXqCece01iDhDoeX1V3y6rbPkNK-1.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-25",
+          "releaseDateText": "25 dic 2026"
+        },
+        {
+          "id": "artificial-2026",
+          "title": "Artificial (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/artificial-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/09/6RKRs1vE0KPQIAtRseP9y6MNJe1.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-25",
+          "releaseDateText": "25 dic 2026"
+        },
+        {
+          "id": "narnia-2026",
+          "title": "Narnia (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/narnia-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/04/lnVdfYxsPCYcgplY6h5dNl5fvjg.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-11-26",
+          "releaseDateText": "26 nov 2026"
+        },
+        {
+          "id": "bone-singer-2026",
+          "title": "Bone Singer (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/bone-singer-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/09/fLBZZv64ShpqudfSCYyFN5TuyHN.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-12-31",
+          "releaseDateText": "31 dic 2026"
+        },
+        {
+          "id": "jimmy-2026",
+          "title": "Jimmy (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/jimmy-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/07/c3fWnsg5VEP5EhYZ4oY2NpFrrU1.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-11-20",
+          "releaseDateText": "20 nov 2026"
+        },
+        {
+          "id": "witch-on-the-holy-night-la-pelicula-2026",
+          "title": "Witch on the holy night: La pelicula (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/witch-on-the-holy-night-la-pelicula-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/12/iPyunhbB86AeG7SBnV8oJwIEdmi.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-11-20",
+          "releaseDateText": "20 nov 2026"
+        },
+        {
+          "id": "tigre-de-papel-2026-2",
+          "title": "Tigre de Papel (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/tigre-de-papel-2026-2/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/12/z5R6J4a1OPuXcB0bIASyikJocNb.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-11-13",
+          "releaseDateText": "13 nov 2026"
+        },
+        {
+          "id": "el-gato-con-sombrero-2026",
+          "title": "El gato con sombrero (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-gato-con-sombrero-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/07/5rS3PbnARmbbL3LiLhEX3Tr0l6k.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-11-05",
+          "releaseDateText": "5 nov 2026"
+        },
+        {
+          "id": "la-era-de-hielo-mundo-de-lava-2027",
+          "title": "La era de hielo: Mundo de lava (2027)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-era-de-hielo-mundo-de-lava-2027/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/12/bDSSK8ElodCawPu25TljQlC5Sws.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2027-01-28",
+          "releaseDateText": "28 ene 2027"
+        },
+        {
+          "id": "michael-jackson-a-life-in-music-2026",
+          "title": "Michael Jackson: A Life in Music (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/michael-jackson-a-life-in-music-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/08/aekwk423LleTvQDV9t2Z0NLG0PO.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-09-29",
+          "releaseDateText": "29 sep 2026"
+        },
+        {
+          "id": "s-w-a-t-exiles-2026",
+          "title": "S.W.A.T. Exiles (2026)",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/s-w-a-t-exiles-2026/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/09/42CXrSRsjd6BATuVMIVJiw5NS4D.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2026-09-25",
+          "releaseDateText": "25 sep 2026"
+        },
+        {
+          "id": "gatto-2027",
+          "title": "Gatto (2027)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/gatto-2027/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/06/ucF7U0fuMn4MaHotgsL59Ucggsb.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "releaseDate": "2027-03-03",
+          "releaseDateText": "3 mar 2027"
+        }
+      ]
+    },
+    {
+      "id": "novedades-pel-culas",
+      "title": "Novedades Películas",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/pelicula/",
+      "itemCount": 24,
+      "items": [
+        {
+          "id": "en-nombre-de-otro-2026",
+          "title": "En nombre de otro (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/en-nombre-de-otro-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+          "rating": 10.0,
+          "year": 2026,
+          "languages": [
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "virtuous-women-2026",
+          "title": "Virtuous Women (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/virtuous-women-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
+          "rating": 7.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "escondida-en-mi-cabeza-2026",
+          "title": "Escondida en mi cabeza (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/escondida-en-mi-cabeza-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/bkiAtGRwXhqa0EKmBYrkbx94Rzw.jpg",
+          "rating": null,
+          "year": 2026,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "ink-2026",
+          "title": "INK (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/ink-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+          "rating": 5.5,
+          "year": 2026,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "CAM"
+        },
+        {
+          "id": "permafrost-2026",
+          "title": "Permafrost (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/permafrost-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/gPzaBj052pM3tyrcdko8ghQkIV2.jpg",
+          "rating": null,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "your-mother-your-mother-your-mother-2026",
+          "title": "Your Mother Your Mother Your Mother (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/your-mother-your-mother-your-mother-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/h5iZLnD4eIYJcIIO6ZwjfsnLx7H.jpg",
+          "rating": 6.6,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "como-robar-un-banco-2026",
+          "title": "Cómo robar un banco (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/como-robar-un-banco-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+          "rating": 6.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "de-gaulle-resistance-2026",
+          "title": "De Gaulle: Résistance (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/de-gaulle-resistance-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/cbkCQWAKxA6XiAAOv5T9RfaZHhn.jpg",
+          "rating": 7.8,
+          "year": 2026,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-ladron-caballero-2026",
+          "title": "El ladrón caballero (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-ladron-caballero-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/zXgZAvcnivBwrAY8BpQpAthMc8H.jpg",
+          "rating": 5.7,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "dias-de-agosto-2026",
+          "title": "Días de agosto (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/dias-de-agosto-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/uFgbJ2MdkYM7efgt8y2rvgoTJHh.jpg",
+          "rating": 4.0,
+          "year": 2026,
+          "languages": [
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "the-golden-voice-2025",
+          "title": "The Golden Voice (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/the-golden-voice-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/exQZhSIBY79HEetphEZOC9VGuhm.jpg",
+          "rating": 6.0,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "girl-on-edge-2025",
+          "title": "Girl on Edge (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/girl-on-edge-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/vLTAgQJGfrYfoXgF9dgjoNOXCdq.jpg",
+          "rating": 6.3,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "digger-2026",
+          "title": "Digger (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/digger-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+          "rating": 7.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "dragn-2026",
+          "title": "DRAGN (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/dragn-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/sCfVHr5BUwwWETbaDJlEbYyUBrx.jpg",
+          "rating": 4.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "the-fox-2026",
+          "title": "The Fox (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/the-fox-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/unIaSB9LZ0r3iZ2jBAQ2Qi5mFIp.jpg",
+          "rating": 6.0,
+          "year": 2026,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "CAM"
+        },
+        {
+          "id": "las-chicas-no-lloran-2026",
+          "title": "Las chicas no lloran (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/las-chicas-no-lloran-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/gqF1aeQb2NuX1r5JPmX66HI4J2L.jpg",
+          "rating": 5.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "los-cuatro-fantasticos-primeros-pasos-2025",
+          "title": "Los Cuatro Fantásticos: Primeros pasos (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/los-cuatro-fantasticos-primeros-pasos-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
+          "rating": 7.1,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "thunderbolts-2025",
+          "title": "Thunderbolts* (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/thunderbolts-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/zLbhKNJGDSfBCXFNtypM7ZuPTaW.jpg",
+          "rating": 7.6,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "deadpool-wolverine-2024",
+          "title": "Deadpool & Wolverine (2024)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/deadpool-wolverine-2024/",
+          "poster": "https://image.tmdb.org/t/p/w500/9TFSqghEHrlBMRR63yTx80Orxva.jpg",
+          "rating": 8.2,
+          "year": 2024,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "capitan-america-un-nuevo-mundo",
+          "title": "Capitán América: Un nuevo mundo (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/capitan-america-un-nuevo-mundo/",
+          "poster": "https://image.tmdb.org/t/p/w500/xVwP4GCbEfO66JSSyonnAhU3Fad.jpg",
+          "rating": 6.2,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "fragmentos-2025",
+          "title": "Fragmentos (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/fragmentos-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/4YhUuuw0pOzLtImHaXcYh84jvGY.jpg",
+          "rating": 6.0,
+          "year": 2025,
+          "languages": [
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "mas-alla-del-tiempo-2026",
+          "title": "Más Allá del Tiempo (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/mas-alla-del-tiempo-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/vbyd7Q5b2WHVlefq8pAmA21xoPa.jpg",
+          "rating": 7.0,
+          "year": 2026,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "CAM"
+        },
+        {
+          "id": "tigre-de-papel-2026-2",
+          "title": "Tigre de Papel (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/tigre-de-papel-2026-2/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/12/z5R6J4a1OPuXcB0bIASyikJocNb.jpg",
+          "rating": null,
+          "year": 2026,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "la-era-de-hielo-mundo-de-lava-2027",
+          "title": "La era de hielo: Mundo de lava (2027)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-era-de-hielo-mundo-de-lava-2027/",
+          "poster": "https://detodopeliculas.nu/wp-content/uploads/2026/12/bDSSK8ElodCawPu25TljQlC5Sws.jpg",
+          "rating": null,
+          "year": 2027,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "novedades-series",
+      "title": "Novedades Series",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/ver/serie/",
+      "itemCount": 24,
+      "items": [
+        {
+          "id": "who-the-hell-is-hamish",
+          "title": "Who the Hell Is Hamish?",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/who-the-hell-is-hamish/",
+          "poster": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+          "rating": 7.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        },
+        {
+          "id": "tulsa-king",
+          "title": "Tulsa King",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/tulsa-king/",
+          "poster": "https://image.tmdb.org/t/p/w500/yzRnj5GMZEjiW9xTGkz8cVNyzH9.jpg",
+          "rating": 8.3,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T4·E9"
+        },
+        {
+          "id": "garfield",
+          "title": "Garfield",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/garfield/",
+          "poster": "https://image.tmdb.org/t/p/w500/5bu2JTptdQDvw4mT3vzHTfV41D2.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E17"
+        },
+        {
+          "id": "percy-jackson-y-los-dioses-del-olimpo",
+          "title": "Percy Jackson y los dioses del Olimpo",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/percy-jackson-y-los-dioses-del-olimpo/",
+          "poster": "https://image.tmdb.org/t/p/w500/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+          "rating": 7.3,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T3·E8"
+        },
+        {
+          "id": "nocturno",
+          "title": "Nocturno",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/nocturno/",
+          "poster": "https://image.tmdb.org/t/p/w500/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+          "rating": 4.6,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "12-12-12",
+          "title": "12 12 12",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/12-12-12/",
+          "poster": "https://image.tmdb.org/t/p/w500/nCl5TZIKuQY1QuWnCyyN9fzxV7z.jpg",
+          "rating": 5.3,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        },
+        {
+          "id": "dexter-resurreccion",
+          "title": "Dexter: Resurrección",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/dexter-resurreccion/",
+          "poster": "https://image.tmdb.org/t/p/w500/fORqf1CdugrD5oHnGYL24VZktFQ.jpg",
+          "rating": 9.1,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E7"
+        },
+        {
+          "id": "yellowjackets",
+          "title": "Yellowjackets",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/yellowjackets/",
+          "poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+          "rating": 7.4,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T4·E4"
+        },
+        {
+          "id": "al-este-del-eden-2026",
+          "title": "Al este del Edén (2026)",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/al-este-del-eden-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
+          "rating": 8.0,
+          "year": 2026,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "de-nueve-a-seis",
+          "title": "De nueve a seis",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/de-nueve-a-seis/",
+          "poster": "https://image.tmdb.org/t/p/w500/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
+          "rating": 5.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        },
+        {
+          "id": "extraordinary-attorney-minami",
+          "title": "Extraordinary Attorney Minami",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/extraordinary-attorney-minami/",
+          "poster": "https://image.tmdb.org/t/p/w500/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
+          "rating": 6.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "dtf-st-louis",
+          "title": "DTF St. Louis",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/dtf-st-louis/",
+          "poster": "https://image.tmdb.org/t/p/w500/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
+          "rating": 4.6,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E7"
+        },
+        {
+          "id": "murder-in-a-small-town",
+          "title": "Murder in a Small Town",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/murder-in-a-small-town/",
+          "poster": "https://image.tmdb.org/t/p/w500/9oE2YKjY9mo7LVEUVm8NuaKFiEw.jpg",
+          "rating": 6.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E9"
+        },
+        {
+          "id": "the-kardashians",
+          "title": "The Kardashians",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/the-kardashians/",
+          "poster": "https://image.tmdb.org/t/p/w500/bBASCWaCKj5jdzNoXIFCSb4zEDj.jpg",
+          "rating": 8.5,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T8·E10"
+        },
+        {
+          "id": "la-diplomatica",
+          "title": "La diplomática",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-diplomatica/",
+          "poster": "https://image.tmdb.org/t/p/w500/1jEUtX0NQyZjZUt575061fKIaXm.jpg",
+          "rating": 7.6,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T4·E8"
+        },
+        {
+          "id": "bronca",
+          "title": "Bronca",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/bronca/",
+          "poster": "https://image.tmdb.org/t/p/w500/mymu4UmxV1ht8avuQYXjJpE1hL5.jpg",
+          "rating": 7.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E8"
+        },
+        {
+          "id": "la-ley-y-el-orden",
+          "title": "La Ley y el Orden",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-ley-y-el-orden/",
+          "poster": "https://image.tmdb.org/t/p/w500/mJ2yrGBbL8AO1ruUYCHkmPD1uYR.jpg",
+          "rating": 7.3,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T25·E21"
+        },
+        {
+          "id": "la-ley-y-el-orden-unidad-de-victimas-especiales",
+          "title": "La Ley y el Orden: Unidad de Víctimas Especiales",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-ley-y-el-orden-unidad-de-victimas-especiales/",
+          "poster": "https://image.tmdb.org/t/p/w500/zvQDigyHIZMKWT8QciLn9xFtGAc.jpg",
+          "rating": 8.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T28·E6"
+        },
+        {
+          "id": "los-pitufos",
+          "title": "Los pitufos",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/los-pitufos/",
+          "poster": "https://image.tmdb.org/t/p/w500/gpmFCDzZA7oKEuzfcUunuJfiUNz.jpg",
+          "rating": 7.1,
+          "year": null,
+          "languages": [
+            "LAT",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T3·E13"
+        },
+        {
+          "id": "con-tacto-especial",
+          "title": "Con tacto especial",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/con-tacto-especial/",
+          "poster": "https://image.tmdb.org/t/p/w500/6l0Hyufh0FiJMJ7zJntD2YnTfHA.jpg",
+          "rating": 8.1,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E16"
+        },
+        {
+          "id": "volver-a-florecer",
+          "title": "Volver a florecer",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/volver-a-florecer/",
+          "poster": "https://image.tmdb.org/t/p/w500/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg",
+          "rating": 6.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E6"
+        },
+        {
+          "id": "the-elite-army-rangers",
+          "title": "The Elite: Army Rangers",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/the-elite-army-rangers/",
+          "poster": "https://image.tmdb.org/t/p/w500/lTLD2orOkHUOKNBbMPvITib1e7k.jpg",
+          "rating": 6.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E4"
+        },
+        {
+          "id": "the-riot",
+          "title": "The Riot",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/the-riot/",
+          "poster": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+          "rating": 6.3,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        },
+        {
+          "id": "ncis-new-york",
+          "title": "NCIS: New York",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/ncis-new-york/",
+          "poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+          "rating": 5.9,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E3"
+        }
+      ]
+    },
+    {
+      "id": "novedades-anime",
+      "title": "Novedades Anime",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/ver/anime/",
+      "itemCount": 24,
+      "items": [
+        {
+          "id": "edens-zero",
+          "title": "Edens Zero",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/edens-zero/",
+          "poster": "https://image.tmdb.org/t/p/w500/2sJPpcEd83mILobIlDG1Jexu9bj.jpg",
+          "rating": 7.6,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E25"
+        },
+        {
+          "id": "uncles-obsession-with-cute-things",
+          "title": "Uncle’s Obsession with Cute Things",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/uncles-obsession-with-cute-things/",
+          "poster": "https://image.tmdb.org/t/p/w500/e5SBbNvz6Fz0jfOXm8yI0CdPZYe.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E10"
+        },
+        {
+          "id": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+          "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/",
+          "poster": "https://image.tmdb.org/t/p/w500/l2bXeBO6f2ZXgKh0ipYKyeMT98v.jpg",
+          "rating": 7.5,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E10"
+        },
+        {
+          "id": "los-siete-caballeros-del-reino-marronnier",
+          "title": "Los siete caballeros del Reino Marronnier",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/los-siete-caballeros-del-reino-marronnier/",
+          "poster": "https://image.tmdb.org/t/p/w500/xev0hYJm5F2VaH6XxM8wqSDYgQg.jpg",
+          "rating": 8.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E10"
+        },
+        {
+          "id": "rilakkuma",
+          "title": "Rilakkuma",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/rilakkuma/",
+          "poster": "https://image.tmdb.org/t/p/w500/daHe9FgalV98dq9FyWpXNyF2ElN.jpg",
+          "rating": 8.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E35"
+        },
+        {
+          "id": "psyren",
+          "title": "Psyren",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/psyren/",
+          "poster": "https://image.tmdb.org/t/p/w500/EQNjH4oeCm9pD58fi2s4WZyjgA.jpg",
+          "rating": 7.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E7"
+        },
+        {
+          "id": "la-magia-de-un-retornado-debe-ser-especial",
+          "title": "La magia de un retornado debe ser especial",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/la-magia-de-un-retornado-debe-ser-especial/",
+          "poster": "https://image.tmdb.org/t/p/w500/yiuyTrTGJe4I4XFgI652qSeB6Yn.jpg",
+          "rating": 7.1,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E10"
+        },
+        {
+          "id": "the-iceblade-sorcerer-shall-rule-the-world",
+          "title": "The Iceblade Sorcerer Shall Rule the World",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/the-iceblade-sorcerer-shall-rule-the-world/",
+          "poster": "https://image.tmdb.org/t/p/w500/nTUGnwgKYfcKqhYNUiol9c8UwRU.jpg",
+          "rating": 6.9,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E10"
+        },
+        {
+          "id": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+          "title": "The Exiled Heavy Knight Knows How to Game the System",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/the-exiled-heavy-knight-knows-how-to-game-the-system/",
+          "poster": "https://image.tmdb.org/t/p/w500/flcyEjfwHECnqgXMGNZsajLg1rv.jpg",
+          "rating": 8.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E24"
+        },
+        {
+          "id": "magic-knight-rayearth",
+          "title": "Magic Knight Rayearth",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/magic-knight-rayearth/",
+          "poster": "https://image.tmdb.org/t/p/w500/mfTYbPbuxZkbJlmh0LpNegjPGw8.jpg",
+          "rating": 9.0,
+          "year": null,
+          "languages": [
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E10"
+        },
+        {
+          "id": "dragon-ball-super-beerus",
+          "title": "Dragon Ball Super: Beerus",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/dragon-ball-super-beerus/",
+          "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+          "rating": 9.7,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E9"
+        },
+        {
+          "id": "fx-fighter-kurumi-chan",
+          "title": "FX Fighter Kurumi-chan",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/fx-fighter-kurumi-chan/",
+          "poster": "https://image.tmdb.org/t/p/w500/6Tf1ETXseEoNAMyofy3aRoJtqaR.jpg",
+          "rating": 8.9,
+          "year": null,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E11"
+        },
+        {
+          "id": "bungou-stray-dogs",
+          "title": "Bungou Stray Dogs",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/bungou-stray-dogs/",
+          "poster": "https://image.tmdb.org/t/p/w500/4WlY8Wflsa4ySLxwQzBSLORBQPy.jpg",
+          "rating": 8.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E60"
+        },
+        {
+          "id": "buenas-noches-mundo",
+          "title": "Buenas noches, mundo",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/buenas-noches-mundo/",
+          "poster": "https://image.tmdb.org/t/p/w500/s8FvuD1IMIpvoTLHUrKP3jBwxwe.jpg",
+          "rating": 6.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "sket-dance",
+          "title": "SKET DANCE",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/sket-dance/",
+          "poster": "https://image.tmdb.org/t/p/w500/wYMBMX3s6X3aCTifAIrLRxR5A3f.jpg",
+          "rating": 6.5,
+          "year": null,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E77"
+        },
+        {
+          "id": "xl-joushi",
+          "title": "XL Joushi",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/xl-joushi/",
+          "poster": "https://image.tmdb.org/t/p/w500/g69Q5Wc4DDpjpmWMKg2ElY1QPQt.jpg",
+          "rating": 5.9,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "neon-genesis-evangelion",
+          "title": "Neon Genesis Evangelion",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/neon-genesis-evangelion/",
+          "poster": "https://image.tmdb.org/t/p/w500/8t5BmqgaYQQckYXF4Q9M1cVnqXt.jpg",
+          "rating": 8.6,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E26"
+        },
+        {
+          "id": "dark-machine-the-animation",
+          "title": "DARK MACHINE THE ANIMATION",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/dark-machine-the-animation/",
+          "poster": "https://image.tmdb.org/t/p/w500/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "magical-sempai",
+          "title": "Magical Sempai",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/magical-sempai/",
+          "poster": "https://image.tmdb.org/t/p/w500/eT1qeQc4A47dj2SxogtIXGvVhG.jpg",
+          "rating": 8.3,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "flcl",
+          "title": "FLCL",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/flcl/",
+          "poster": "https://image.tmdb.org/t/p/w500/anr0fmIho046C7Wcz9oHkG52eca.jpg",
+          "rating": 7.9,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T5·E3"
+        },
+        {
+          "id": "classroom-for-heroes",
+          "title": "classroom for heroes",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/classroom-for-heroes/",
+          "poster": "https://image.tmdb.org/t/p/w500/7rBoa50RsUGE9v5VntUgQ7HAU1n.jpg",
+          "rating": 7.7,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "my-tiny-senpai",
+          "title": "My Tiny Senpai",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/my-tiny-senpai/",
+          "poster": "https://image.tmdb.org/t/p/w500/2dA5Hhh2GIZPudcp4gRRV2RZl7o.jpg",
+          "rating": 7.4,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "full-moon-buscando-la-luna-llena",
+          "title": "Full Moon: Buscando la Luna Llena",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/full-moon-buscando-la-luna-llena/",
+          "poster": "https://image.tmdb.org/t/p/w500/mhitdWSMqFhQFt0MC7u0FguDHbJ.jpg",
+          "rating": 7.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E52"
+        },
+        {
+          "id": "kami-tachi-ni-hirowareta-otoko",
+          "title": "Kami-tachi ni Hirowareta Otoko",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/kami-tachi-ni-hirowareta-otoko/",
+          "poster": "https://image.tmdb.org/t/p/w500/2O31z9vcm0KTXCNAAS566uq7rbi.jpg",
+          "rating": 8.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E12"
+        }
+      ]
+    },
+    {
+      "id": "cl-sicos-reci-n-agregados",
+      "title": "Clásicos recién agregados",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/clasicos/",
+      "itemCount": 24,
+      "items": [
+        {
+          "id": "sociedad-para-el-crimen-1968",
+          "title": "Sociedad para el crimen (1968)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/sociedad-para-el-crimen-1968/",
+          "poster": "https://image.tmdb.org/t/p/w500/goEqhvKY4S2iaxAcC8SW5VRbiad.jpg",
+          "rating": 6.8,
+          "year": 1968,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "en-trance-2013",
+          "title": "En trance (2013)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/en-trance-2013/",
+          "poster": "https://image.tmdb.org/t/p/w500/doqPDahogP1zyjOwdmOygCWTCaO.jpg",
+          "rating": 6.6,
+          "year": 2013,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-caso-thomas-crown-1999",
+          "title": "El Caso Thomas Crown (1999)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-caso-thomas-crown-1999/",
+          "poster": "https://image.tmdb.org/t/p/w500/l7wKClInRHuJi1LO2Lfp1eYkz6f.jpg",
+          "rating": 6.8,
+          "year": 1999,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "los-picapiedra-1994",
+          "title": "Los Picapiedra (1994)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/los-picapiedra-1994/",
+          "poster": "https://image.tmdb.org/t/p/w500/z3NM5Lk7iIUI03ImIbH7Ihn8J7w.jpg",
+          "rating": 5.4,
+          "year": 1994,
+          "languages": [],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "ao-ashi",
+          "title": "Ao Ashi",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/ao-ashi/",
+          "poster": "https://image.tmdb.org/t/p/w500/zoQf7ZycPDtrxRWTLMlw7DMqgPI.jpg",
+          "rating": 7.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E10"
+        },
+        {
+          "id": "la-cordillera-2017",
+          "title": "La cordillera (2017)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-cordillera-2017/",
+          "poster": "https://image.tmdb.org/t/p/w500/bjrdb6VLEtBcdcKGbyhRfNe51eo.jpg",
+          "rating": 5.9,
+          "year": 2017,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "mr-365-2018",
+          "title": "Mr. 365 (2018)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/mr-365-2018/",
+          "poster": "https://image.tmdb.org/t/p/w500/nwzlrlhq44OhTvsbvDk70hPvh5i.jpg",
+          "rating": 6.2,
+          "year": 2018,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "las-mujeres-arriba-2000",
+          "title": "Las mujeres arriba (2000)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/las-mujeres-arriba-2000/",
+          "poster": "https://image.tmdb.org/t/p/w500/bEYQgIQjbOSe7twwxJBpTYctFlw.jpg",
+          "rating": 6.1,
+          "year": 2000,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "serpientes-a-bordo-2006",
+          "title": "Serpientes a Bordo (2006)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/serpientes-a-bordo-2006/",
+          "poster": "https://image.tmdb.org/t/p/w500/wWiIguZpbAHrKIMQAYGpztqNGlP.jpg",
+          "rating": 5.5,
+          "year": 2006,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "death-on-the-border-2023",
+          "title": "Death on the Border (2023)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/death-on-the-border-2023/",
+          "poster": "https://image.tmdb.org/t/p/w500/vtWSe62cGrrijrf4k4GX0tTse0i.jpg",
+          "rating": 5.8,
+          "year": 2023,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "rasen-1998",
+          "title": "Rasen (1998)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/rasen-1998/",
+          "poster": "https://image.tmdb.org/t/p/w500/bRJwuJCkZZMsqzCyiM6frbDXljk.jpg",
+          "rating": 5.4,
+          "year": 1998,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "doctor-strange-en-el-multiverso-de-la-locura-2022",
+          "title": "Doctor Strange en el multiverso de la locura (2022)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/doctor-strange-en-el-multiverso-de-la-locura-2022/",
+          "poster": "https://image.tmdb.org/t/p/w500/9VZO30aIAhQoiiP3qsRd5jd7UvQ.jpg",
+          "rating": 7.3,
+          "year": 2022,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "pantera-negra-wakanda-por-siempre",
+          "title": "Pantera Negra: Wakanda por siempre (2022)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/pantera-negra-wakanda-por-siempre/",
+          "poster": "https://image.tmdb.org/t/p/w500/mYpT2R7639KvKZ668uoQGS2QNFp.jpg",
+          "rating": 7.2,
+          "year": 2022,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "x-men-2-2003",
+          "title": "X-Men 2 (2003)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/x-men-2-2003/",
+          "poster": "https://image.tmdb.org/t/p/w500/bnZUa8bCq2uz56Jv6Clpcjtvw0V.jpg",
+          "rating": 7.1,
+          "year": 2003,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "cherry-2000-1987",
+          "title": "Cherry 2000 (1987)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/cherry-2000-1987/",
+          "poster": "https://image.tmdb.org/t/p/w500/5l8WctUAqD2DbIC9cGSCDDWGzl3.jpg",
+          "rating": 6.0,
+          "year": 1987,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "sin-rastro-alguno-2007",
+          "title": "Sin rastro alguno (2007)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/sin-rastro-alguno-2007/",
+          "poster": "https://image.tmdb.org/t/p/w500/x9v7gtShbgoxhAWhB1kFxSyBiA.jpg",
+          "rating": 6.1,
+          "year": 2007,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "dracula-la-historia-jamas-contada-2014",
+          "title": "Drácula: La Historia Jamás Contada (2014)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/dracula-la-historia-jamas-contada-2014/",
+          "poster": "https://image.tmdb.org/t/p/w500/gEJqywFJ6NC7udiUYoB1Z0we2LV.jpg",
+          "rating": 6.5,
+          "year": 2014,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "guns-for-san-sebastian-1967",
+          "title": "Guns for San Sebastian (1967)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/guns-for-san-sebastian-1967/",
+          "poster": "https://image.tmdb.org/t/p/w500/lC8uEGJGKTSKsToieEdJwk57TlC.jpg",
+          "rating": 7.1,
+          "year": 1967,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "1-1-2-hora-2017",
+          "title": "1 1/2 Hora (2017)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/1-1-2-hora-2017/",
+          "poster": "https://image.tmdb.org/t/p/w500/geAH9m48gONcbEMt9j1LMxPQOXa.jpg",
+          "rating": 5.0,
+          "year": 2017,
+          "languages": [
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "the-walking-dead",
+          "title": "The Walking Dead",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/the-walking-dead/",
+          "poster": "https://image.tmdb.org/t/p/w500/kuPOrTbvqJisGskhYIZyUOHrS3J.jpg",
+          "rating": 8.1,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T11·E24"
+        },
+        {
+          "id": "resident-evil-la-tiniebla-infinita",
+          "title": "Resident Evil: La tiniebla infinita",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/resident-evil-la-tiniebla-infinita/",
+          "poster": "https://image.tmdb.org/t/p/w500/fX9g0ULNjF0e7ESBBlsdo4QMcVG.jpg",
+          "rating": 7.6,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E4"
+        },
+        {
+          "id": "resident-evil",
+          "title": "Resident Evil",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/resident-evil/",
+          "poster": "https://image.tmdb.org/t/p/w500/rmLvn4w4HMdxobPkjmIqrhJiXDO.jpg",
+          "rating": 5.5,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "fear-the-walking-dead",
+          "title": "Fear the Walking Dead",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/fear-the-walking-dead/",
+          "poster": "https://image.tmdb.org/t/p/w500/rdaB95H0qnBd2Y3j8FOjUkxBuBk.jpg",
+          "rating": 7.6,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T8·E12"
+        },
+        {
+          "id": "sore-dake-ga-neck",
+          "title": "Ahí está el Cuello de Botella",
+          "type": "anime",
+          "url": "https://detodopeliculas.nu/serie/sore-dake-ga-neck/",
+          "poster": "https://image.tmdb.org/t/p/w500/ylA3JsaXErXRRWGii3BxdsPchov.jpg",
+          "rating": 7.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        }
+      ]
+    },
+    {
+      "id": "camino-a-avengers-doomsday",
+      "title": "Camino a Avengers: Doomsday",
+      "layout": "poster",
+      "viewAllUrl": null,
+      "itemCount": 15,
+      "items": [
+        {
+          "id": "x-men-2000",
+          "title": "X-Men (2000)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/x-men-2000/",
+          "poster": "https://image.tmdb.org/t/p/w500/bojMb5j1dOHvD1cKffI0AW9ARkk.jpg",
+          "rating": 7.0,
+          "year": 2000,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 1
+        },
+        {
+          "id": "x-men-2-2003",
+          "title": "X-Men 2 (2003)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/x-men-2-2003/",
+          "poster": "https://image.tmdb.org/t/p/w500/bnZUa8bCq2uz56Jv6Clpcjtvw0V.jpg",
+          "rating": 7.1,
+          "year": 2003,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 2
+        },
+        {
+          "id": "capitan-america-el-primer-vengador-2011",
+          "title": "Capitán América: El primer vengador (2011)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/capitan-america-el-primer-vengador-2011/",
+          "poster": "https://image.tmdb.org/t/p/w500/i5eSA5DK5iAv53SB4yv57bN56o6.jpg",
+          "rating": 7.0,
+          "year": 2011,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 3
+        },
+        {
+          "id": "the-avengers-los-vengadores-2012",
+          "title": "The Avengers: Los Vengadores (2012)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/the-avengers-los-vengadores-2012/",
+          "poster": "https://image.tmdb.org/t/p/w500/ugX4WZJO3jEvTOerctAWJLinujo.jpg",
+          "rating": 7.7,
+          "year": 2012,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 4
+        },
+        {
+          "id": "vengadores-infinity-war-2018",
+          "title": "Vengadores: Infinity War (2018)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/vengadores-infinity-war-2018/",
+          "poster": "https://image.tmdb.org/t/p/w500/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+          "rating": 8.2,
+          "year": 2018,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 5
+        },
+        {
+          "id": "avengers-endgame-2019",
+          "title": "Avengers: Endgame (2019)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/avengers-endgame-2019/",
+          "poster": "https://image.tmdb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+          "rating": 8.3,
+          "year": 2019,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 6
+        },
+        {
+          "id": "loki",
+          "title": "Loki",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/loki/",
+          "poster": "https://image.tmdb.org/t/p/w500/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
+          "rating": 8.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 7,
+          "latestEpisode": "T2·E6"
+        },
+        {
+          "id": "shang-chi-y-la-leyenda-de-los-diez-anillos-2021",
+          "title": "Shang-Chi y la leyenda de los diez anillos (2021)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/shang-chi-y-la-leyenda-de-los-diez-anillos-2021/",
+          "poster": "https://image.tmdb.org/t/p/w500/3j7u3lqe2WJOlh9tEKHcbSMCBmW.jpg",
+          "rating": 7.6,
+          "year": 2021,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 8
+        },
+        {
+          "id": "spider-man-no-way-home-spider-man-sin-camino-a-casa",
+          "title": "Spider-Man: Sin camino a casa (2021)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/spider-man-no-way-home-spider-man-sin-camino-a-casa/",
+          "poster": "https://image.tmdb.org/t/p/w500/miZFgV81xG324rpUknQX8dtXuBl.jpg",
+          "rating": 8.2,
+          "year": 2021,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 9
+        },
+        {
+          "id": "doctor-strange-en-el-multiverso-de-la-locura-2022",
+          "title": "Doctor Strange en el multiverso de la locura (2022)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/doctor-strange-en-el-multiverso-de-la-locura-2022/",
+          "poster": "https://image.tmdb.org/t/p/w500/9VZO30aIAhQoiiP3qsRd5jd7UvQ.jpg",
+          "rating": 7.3,
+          "year": 2022,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 10
+        },
+        {
+          "id": "pantera-negra-wakanda-por-siempre",
+          "title": "Pantera Negra: Wakanda por siempre (2022)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/pantera-negra-wakanda-por-siempre/",
+          "poster": "https://image.tmdb.org/t/p/w500/mYpT2R7639KvKZ668uoQGS2QNFp.jpg",
+          "rating": 7.2,
+          "year": 2022,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 11
+        },
+        {
+          "id": "deadpool-wolverine-2024",
+          "title": "Deadpool & Wolverine (2024)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/deadpool-wolverine-2024/",
+          "poster": "https://image.tmdb.org/t/p/w500/9TFSqghEHrlBMRR63yTx80Orxva.jpg",
+          "rating": 8.2,
+          "year": 2024,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 12
+        },
+        {
+          "id": "capitan-america-un-nuevo-mundo",
+          "title": "Capitán América: Un nuevo mundo (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/capitan-america-un-nuevo-mundo/",
+          "poster": "https://image.tmdb.org/t/p/w500/xVwP4GCbEfO66JSSyonnAhU3Fad.jpg",
+          "rating": 6.2,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 13
+        },
+        {
+          "id": "thunderbolts-2025",
+          "title": "Thunderbolts* (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/thunderbolts-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/zLbhKNJGDSfBCXFNtypM7ZuPTaW.jpg",
+          "rating": 7.6,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 14
+        },
+        {
+          "id": "los-cuatro-fantasticos-primeros-pasos-2025",
+          "title": "Los Cuatro Fantásticos: Primeros pasos (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/los-cuatro-fantasticos-primeros-pasos-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
+          "rating": 7.1,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "order": 15
+        }
+      ]
+    },
+    {
+      "id": "acci-n-y-aventura",
+      "title": "Acción y Aventura",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/genero/accion/",
+      "itemCount": 16,
+      "items": [
+        {
+          "id": "mortal-kombat-ii-2026",
+          "title": "Mortal Kombat II (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/mortal-kombat-ii-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/ivVKHht5jutNGnObn1y5sSDrAXn.jpg",
+          "rating": 7.9,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "supergirl-2026",
+          "title": "Supergirl (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/supergirl-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/niSvU02l2BONH9ivubV6K1a5QiK.jpg",
+          "rating": 6.7,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "amos-del-universo-2026",
+          "title": "Amos del Universo (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/amos-del-universo-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/vo76hj9nwlX3qZxUkqUOpAbBYUs.jpg",
+          "rating": 7.2,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "star-wars-the-mandalorian-and-grogu-2026",
+          "title": "Star Wars: The Mandalorian and Grogu (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/star-wars-the-mandalorian-and-grogu-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg",
+          "rating": 6.6,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "colony-2026",
+          "title": "Colony (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/colony-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/lkqrY8lioj8jwAXFnx6c5tc5Gv3.jpg",
+          "rating": 7.6,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "maquina-de-guerra-2026",
+          "title": "Máquina de guerra (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/maquina-de-guerra-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/d5YmQx9kPLQBHEboGwrAavypztB.jpg",
+          "rating": 6.9,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "street-fighter-2026",
+          "title": "Street Fighter (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/street-fighter-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+          "rating": 6.2,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-guardian-ultimo-refugio-2026",
+          "title": "El guardián: Último refugio (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-guardian-ultimo-refugio-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/j1knvM0CSG1TWWEdgz4AVqb5CXP.jpg",
+          "rating": 7.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "the-legend-of-aang-the-last-airbender-2026",
+          "title": "The Legend of Aang: The Last Airbender (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/the-legend-of-aang-the-last-airbender-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/AbUa37L0mRs4RtMLvSD6cWZcPJP.jpg",
+          "rating": 9.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-corazon-de-la-bestia-2026",
+          "title": "El corazón de la bestia (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-corazon-de-la-bestia-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/kVDHPDggier9ciMc8Xglinq1jWv.jpg",
+          "rating": 7.9,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "la-odisea-2026-2",
+          "title": "The Odyssey (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-odisea-2026-2/",
+          "poster": "https://image.tmdb.org/t/p/w500/yMZZfzXzB5EolDIP9Z6kpW0SdFi.jpg",
+          "rating": 6.2,
+          "year": 2026,
+          "languages": [
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "codigo-venganza-2026",
+          "title": "Código: Venganza (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/codigo-venganza-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/6PwLfI2qpRZIIwN63XnNMYAqj87.jpg",
+          "rating": 7.6,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "buena-suerte-pasalo-bien-no-mueras-2025",
+          "title": "Buena suerte, pásalo bien, no mueras (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/buena-suerte-pasalo-bien-no-mueras-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/dtEVoZBMuwlgz4mh4PA75eVbBM1.jpg",
+          "rating": 7.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "citizen-vigilante-2026",
+          "title": "Citizen Vigilante (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/citizen-vigilante-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg",
+          "rating": 7.1,
+          "year": 2026,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "boda-sangrienta-2-2026",
+          "title": "Boda sangrienta 2 (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/boda-sangrienta-2-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/qxVUkNjXjYg63uQkTqM5ES8Ahaw.jpg",
+          "rating": 7.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "en-la-zona-gris-2026",
+          "title": "En la zona gris (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/en-la-zona-gris-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/yfgquGqeT6DtdsIzPPzTLRABBy0.jpg",
+          "rating": 6.4,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pel-culas-de-terror",
+      "title": "Películas de Terror",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/genero/terror/",
+      "itemCount": 16,
+      "items": [
+        {
+          "id": "scary-movie-terrorificamente-incorrecta-2026",
+          "title": "Scary Movie: Terroríficamente incorrecta (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/scary-movie-terrorificamente-incorrecta-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/qhGf7btEU9hcGz3A0lneNptJKL7.jpg",
+          "rating": 6.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "obsesion-2025",
+          "title": "Obsesión (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/obsesion-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg",
+          "rating": 8.1,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "backrooms-sin-salida-2026",
+          "title": "Backrooms: Sin Salida (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/backrooms-sin-salida-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/u3CfgxtnZRxbIm8JuVTzt3DXQhg.jpg",
+          "rating": 7.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "resident-evil-noche-cero-2026",
+          "title": "Resident Evil: Noche cero (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/resident-evil-noche-cero-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/ntmaNFJ7O60n45E1E6HZlXeSV5e.jpg",
+          "rating": 7.3,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "evil-dead-en-llamas-2026",
+          "title": "Evil Dead: En llamas (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/evil-dead-en-llamas-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/hDXmoQJ7EClgjv83Z0vEIQu2t7S.jpg",
+          "rating": 7.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "scream-7-2026",
+          "title": "Scream 7 (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/scream-7-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/hflipaW7mtfKZM9WFEyzUdFsgSk.jpg",
+          "rating": 6.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "ayuda-2026",
+          "title": "¡Ayuda! (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/ayuda-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/m6cubm61t8UfL4KhkP4DJVrWjhj.jpg",
+          "rating": 6.9,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "HDCAM"
+        },
+        {
+          "id": "la-noche-del-demonio-estan-entre-nosotros-2026",
+          "title": "La noche del demonio: Están entre nosotros (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-noche-del-demonio-estan-entre-nosotros-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/e39otwsMlSNLflKeQsmdbcl0ZQ9.jpg",
+          "rating": 7.7,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "whistle-el-silbido-del-mal-2026",
+          "title": "Whistle: El silbido del mal (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/whistle-el-silbido-del-mal-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/cApRXj6meulAQMYQrhjfVvZEItl.jpg",
+          "rating": 5.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "HDCAM"
+        },
+        {
+          "id": "madre-siniestra-2026",
+          "title": "Madre siniestra (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/madre-siniestra-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/5yUwsjgWlYCIF5ck1NaUr5zEGg7.jpg",
+          "rating": null,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "la-posesion-de-la-momia-2026",
+          "title": "La posesión de la momia (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-posesion-de-la-momia-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/qlLsNgRUiPPEIVbcqZR2KmOBL7e.jpg",
+          "rating": 6.7,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "exterminio-el-templo-de-huesos-2026",
+          "title": "Exterminio: El templo de huesos (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/exterminio-el-templo-de-huesos-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/2DTPapravB7kVBWjm6RsqEWyNqn.jpg",
+          "rating": 6.8,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "hokum-la-maldicion-de-la-bruja-2026",
+          "title": "Hokum: La maldición de la bruja (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/hokum-la-maldicion-de-la-bruja-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/hzOJEzqrOtwXbPw1U5nZMvTaljQ.jpg",
+          "rating": 6.9,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "mar-ia-2023",
+          "title": "Mar.IA (2023)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/mar-ia-2023/",
+          "poster": "https://image.tmdb.org/t/p/w500/bGEEiHbooWHDU8lACzmA9wlHtoW.jpg",
+          "rating": 3.4,
+          "year": 2023,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "alerta-extincion-2026",
+          "title": "Alerta extinción (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/alerta-extincion-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/aioKGmYADqq09GEIY9vPhK5xoza.jpg",
+          "rating": 6.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "HDCAM"
+        },
+        {
+          "id": "en-mar-abierto-2026",
+          "title": "En mar abierto (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/en-mar-abierto-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/2yXnZvLxfi0paO0HnjpO4rLfocr.jpg",
+          "rating": 7.4,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ciencia-ficci-n-y-fantas-a",
+      "title": "Ciencia Ficción y Fantasía",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/genero/ciencia-ficcion/",
+      "itemCount": 16,
+      "items": [
+        {
+          "id": "proyecto-fin-del-mundo-2026",
+          "title": "Proyecto Fin del mundo (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/proyecto-fin-del-mundo-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+          "rating": 8.3,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-dia-de-la-revelacion-2026",
+          "title": "El día de la revelación (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-dia-de-la-revelacion-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/uGww4UrU3316Mld4p30dgdM09Du.jpg",
+          "rating": 7.4,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-final-de-la-calle-oak-2026",
+          "title": "El final de la calle Oak (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-final-de-la-calle-oak-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/jPBfFTwmgco94oS9ikdt9tqHsxm.jpg",
+          "rating": 6.9,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "avatar-fuego-y-ceniza-2025",
+          "title": "Avatar: Fuego y ceniza (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/avatar-fuego-y-ceniza-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/4n1U0Mwn7djux6VKNYDRWPgS2x6.jpg",
+          "rating": 7.1,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "la-guerra-de-los-ultimos-2026",
+          "title": "La guerra de los últimos (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-guerra-de-los-ultimos-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/3MH4A5LoHfb7CLbqYB6KKB1FmuY.jpg",
+          "rating": null,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "hoppers-operacion-castor-2026",
+          "title": "Hoppers: Operación Castor (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/hoppers-operacion-castor-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/4Z0E1W7YvQ0aVtgj7KKtktb9ukd.jpg",
+          "rating": 7.6,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "sin-piedad-2026",
+          "title": "Sin piedad (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/sin-piedad-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/9zBNg8koM3fjUTPT7QeJHuGG2r9.jpg",
+          "rating": 6.7,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-dia-del-fin-del-mundo-migracion-2026",
+          "title": "El día del fin del mundo: Migración (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-dia-del-fin-del-mundo-migracion-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/q7aijAKE98Fcp6dgR6oWiUkFO2g.jpg",
+          "rating": 6.8,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "primitive-war-2025",
+          "title": "Primitive War (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/primitive-war-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/bRVo9KLSJjfIHCjMTMjpnrblGre.jpg",
+          "rating": 6.5,
+          "year": 2025,
+          "languages": [
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "soulm8te-2026",
+          "title": "Soulm8te (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/soulm8te-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/bNErActDctl6cdUGw9pnjSCmyhQ.jpg",
+          "rating": 5.8,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "worldbreaker-2025",
+          "title": "Worldbreaker (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/worldbreaker-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/ahj1JU8r0uJv7QII5Uj7tKzbEsC.jpg",
+          "rating": 5.9,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "bleach-thousand-year-blood-war-the-calamity-2026",
+          "title": "Bleach: Thousand-Year Blood War – The Calamity (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/bleach-thousand-year-blood-war-the-calamity-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/9HW5N89FN8hdo0PjbYiYVENBeH1.jpg",
+          "rating": 7.0,
+          "year": 2026,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "HDCAM"
+        },
+        {
+          "id": "la-novia-2026",
+          "title": "¡La novia! (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-novia-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/nCFqd7Kol8RpS468NVOdXSU8Fg6.jpg",
+          "rating": 6.4,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "HDCAM"
+        },
+        {
+          "id": "turno-de-noche-2026",
+          "title": "Turno de noche (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/turno-de-noche-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/aioKGmYADqq09GEIY9vPhK5xoza.jpg",
+          "rating": 4.7,
+          "year": 2026,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "CAM"
+        },
+        {
+          "id": "sentinel-2024",
+          "title": "Sentinel (2024)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/sentinel-2024/",
+          "poster": "https://image.tmdb.org/t/p/w500/mbz1Pn6ZFPl6WHFFEaYu4XhkR2t.jpg",
+          "rating": 3.8,
+          "year": 2024,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-hombre-menguante-2025",
+          "title": "El hombre menguante (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-hombre-menguante-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/1hRdOzLWpXdNawaNhktTnRoM0w1.jpg",
+          "rating": 5.9,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comedias",
+      "title": "Comedias",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/genero/comedia/",
+      "itemCount": 16,
+      "items": [
+        {
+          "id": "toy-story-5-2026",
+          "title": "Toy Story 5 (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/toy-story-5-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/1yF3AztF3rQ8MZ8En8974AWo5zZ.jpg",
+          "rating": 8.3,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "super-mario-galaxy-la-pelicula-2026",
+          "title": "Super Mario Galaxy: La película (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/super-mario-galaxy-la-pelicula-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/eEfzkiW28Y3BaHjjgFNkFERNKiK.jpg",
+          "rating": 6.9,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-diablo-viste-a-la-moda-2-2026",
+          "title": "El diablo viste a la moda 2 (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-diablo-viste-a-la-moda-2-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/sz687EF7yJMS4VNEdHKT9ebkhA9.jpg",
+          "rating": 7.1,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "coyote-vs-acme-2026",
+          "title": "Coyote vs ACME (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/coyote-vs-acme-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/uD8uCTTdrsfFmRI468vB8FMoe9T.jpg",
+          "rating": 7.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "moana-2026",
+          "title": "Moana (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/moana-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/wC27PIEqSthbUhaVMdYEhaTzYmo.jpg",
+          "rating": 7.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "minions-monstruos-2026",
+          "title": "Minions & Monstruos (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/minions-monstruos-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/gKTp55PtWGa6rxwwmNUeJwZ6qDj.jpg",
+          "rating": 7.6,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "intercambiados-2026",
+          "title": "Intercambiados (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/intercambiados-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/i89vUDwNhAEWUZSFYITSiv1RIbK.jpg",
+          "rating": 8.9,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "las-ovejas-detectives-2026",
+          "title": "Las ovejas detectives (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/las-ovejas-detectives-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/kMJ4h39xe1fEzbLSt5FJCtEqb2H.jpg",
+          "rating": 7.7,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "over-your-dead-body-2026",
+          "title": "Over Your Dead Body (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/over-your-dead-body-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/5jEVBMKeLbOkp1wEKrpSItFJuul.jpg",
+          "rating": 7.1,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "animales-2026",
+          "title": "Animales (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/animales-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/wOnhgV3RZJhpOMA5b3LWBcfMncB.jpg",
+          "rating": 5.0,
+          "year": 2026,
+          "languages": [
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "buddy-2026",
+          "title": "Buddy (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/buddy-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/6Lh4ZlsAISFQFVfLZ90sE9ycVnN.jpg",
+          "rating": 7.1,
+          "year": 2026,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "jackass-best-and-last-2026",
+          "title": "Jackass: Best and Last (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/jackass-best-and-last-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/8sVomxZ7OBnjaHA0C8lAvSq1fr.jpg",
+          "rating": 7.3,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "entrega-al-limite-2026",
+          "title": "Entrega al límite (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/entrega-al-limite-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/yBKMAIj7clP42UkFejhGDBBoTpb.jpg",
+          "rating": 8.1,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "maridos-en-accion-2026",
+          "title": "Maridos en acción (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/maridos-en-accion-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/12TfQSbwyb3t9PN0KTOTE4NB7lq.jpg",
+          "rating": 7.4,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "la-cabra-que-cambio-el-juego-goat-2026",
+          "title": "La cabra que cambió el juego – GOAT (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-cabra-que-cambio-el-juego-goat-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/l8Y8o3RpFg54gmQQ8GVaxVroFmY.jpg",
+          "rating": 7.6,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "HDCAM"
+        },
+        {
+          "id": "anaconda-2025",
+          "title": "Anaconda (2025)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/anaconda-2025/",
+          "poster": "https://image.tmdb.org/t/p/w500/zX1KJPiGTrzpFcjfOWlmqdRgpQd.jpg",
+          "rating": 6.6,
+          "year": 2025,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-drama",
+      "title": "K-Drama",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/genero/k-drama/",
+      "itemCount": 18,
+      "items": [
+        {
+          "id": "tal-vez-manana",
+          "title": "Tal vez mañana",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/tal-vez-manana/",
+          "poster": "https://image.tmdb.org/t/p/w500/jVNNZFiC4FwNOfV8O6SMWff2Bb.jpg",
+          "rating": 7.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "la-chica-enmascarada",
+          "title": "La chica enmascarada",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-chica-enmascarada/",
+          "poster": "https://image.tmdb.org/t/p/w500/mKRIwsjNRoGes1hVZxU192EQZZL.jpg",
+          "rating": 7.4,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E7"
+        },
+        {
+          "id": "goblin-el-guardian",
+          "title": "Goblin: El Guardián",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/goblin-el-guardian/",
+          "poster": "https://image.tmdb.org/t/p/w500/hBkDR1fCthd0YRMPl1V4wWlM3s1.jpg",
+          "rating": 8.6,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E16"
+        },
+        {
+          "id": "el-amor-es-como-el-chachacha",
+          "title": "El amor es como el chachachá",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/el-amor-es-como-el-chachacha/",
+          "poster": "https://image.tmdb.org/t/p/w500/arj9P7Sy1xNO4RmRCz7RsBmKSS7.jpg",
+          "rating": 8.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E16"
+        },
+        {
+          "id": "el-arte-de-sarah",
+          "title": "El arte de Sarah",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/el-arte-de-sarah/",
+          "poster": "https://image.tmdb.org/t/p/w500/j1ATbgnsoMAg49DuILkWPLuY7Xr.jpg",
+          "rating": 7.5,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "the-blue-road",
+          "title": "The Blue Road",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/the-blue-road/",
+          "poster": "https://image.tmdb.org/t/p/w500/knb9JmYjCpBfMxFRfGhslV8fzxV.jpg",
+          "rating": 7.7,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "de-vuelta-en-samdal-ri",
+          "title": "De vuelta en Samdal-ri",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/de-vuelta-en-samdal-ri/",
+          "poster": "https://image.tmdb.org/t/p/w500/q3PvmNFxIwE5O6IXji2ZeMGFyXe.jpg",
+          "rating": 8.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E16"
+        },
+        {
+          "id": "el-misterio-de-mi-jefe",
+          "title": "El misterio de mi jefe",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/el-misterio-de-mi-jefe/",
+          "poster": "https://image.tmdb.org/t/p/w500/6jzolsyWOZV0KNyMHrPEpz4irye.jpg",
+          "rating": 7.4,
+          "year": null,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "mi-idolo",
+          "title": "Mi Ídolo",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/mi-idolo/",
+          "poster": "https://image.tmdb.org/t/p/w500/h5oOMqtNkMIZjvkpQ7SkOL4wqoD.jpg",
+          "rating": 7.8,
+          "year": null,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "humana-por-accidente",
+          "title": "Humana por accidente",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/humana-por-accidente/",
+          "poster": "https://image.tmdb.org/t/p/w500/oOvc6cuT5V74DtoUhYRnOp3yTfF.jpg",
+          "rating": 8.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "un-novio-por-suscripcion",
+          "title": "Un novio por suscripción",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/un-novio-por-suscripcion/",
+          "poster": "https://image.tmdb.org/t/p/w500/ec87jRvLCXUryjUT2h2Xr5yDNIA.jpg",
+          "rating": 8.4,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E10"
+        },
+        {
+          "id": "propuesta-laboral",
+          "title": "Propuesta laboral",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/propuesta-laboral/",
+          "poster": "https://image.tmdb.org/t/p/w500/xZ7EZjoUPwgVqZFWJRvN2AtuunP.jpg",
+          "rating": 8.5,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E12"
+        },
+        {
+          "id": "la-infiltrada-srta-hong",
+          "title": "La infiltrada Srta. Hong",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-infiltrada-srta-hong/",
+          "poster": "https://image.tmdb.org/t/p/w500/nJ0gSaXfoiPFngy1ulCCuxsKt0q.jpg",
+          "rating": 8.3,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E16"
+        },
+        {
+          "id": "la-emperatriz-divorciada",
+          "title": "La emperatriz divorciada",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-emperatriz-divorciada/",
+          "poster": "https://image.tmdb.org/t/p/w500/7cS90VaWOqQhgmsT0FYXYmIMcRp.jpg",
+          "rating": 8.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E10"
+        },
+        {
+          "id": "crazy-love",
+          "title": "Crazy Love",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/crazy-love/",
+          "poster": "https://image.tmdb.org/t/p/w500/9Dbm5tZGsICW0whb5jwBNS6xGSD.jpg",
+          "rating": 7.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E16"
+        },
+        {
+          "id": "un-trabajo-maldito",
+          "title": "Un trabajo maldito",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/un-trabajo-maldito/",
+          "poster": "https://image.tmdb.org/t/p/w500/vxXNPQjCZkdTWmXZEkgxVVrftex.jpg",
+          "rating": 8.2,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "el-principe-del-cafe",
+          "title": "El príncipe del café",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/el-principe-del-cafe/",
+          "poster": "https://image.tmdb.org/t/p/w500/bTWh5oXr9eiJB8ohm1IQFBkdtdI.jpg",
+          "rating": 8.1,
+          "year": null,
+          "languages": [
+            "LAT"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E17"
+        },
+        {
+          "id": "podemos-ayudar",
+          "title": "¿Podemos ayudar?",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/podemos-ayudar/",
+          "poster": "https://image.tmdb.org/t/p/w500/4WRmW8ATNfKbacwh9eeL8i4SpSl.jpg",
+          "rating": 7.9,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E16"
+        }
+      ]
+    },
+    {
+      "id": "romance",
+      "title": "Romance",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/genero/romance/",
+      "itemCount": 16,
+      "items": [
+        {
+          "id": "perfectos-mentirosos-2026",
+          "title": "Perfectos mentirosos (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/perfectos-mentirosos-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/efIgLApItIC4DUY60MGCpFOGcVw.jpg",
+          "rating": 8.0,
+          "year": 2026,
+          "languages": [
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "cumbres-borrascosas-2026",
+          "title": "Cumbres borrascosas (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/cumbres-borrascosas-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/afGUJcMBJloAUp9uC27MQiqkD7X.jpg",
+          "rating": 6.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "quality": "CAM"
+        },
+        {
+          "id": "leviticus-2026",
+          "title": "Leviticus (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/leviticus-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/h8l06Py59ZgU0GJok4gBOuSWgNY.jpg",
+          "rating": 6.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-ultimo-depredador-2026",
+          "title": "El último depredador (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-ultimo-depredador-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/8oX64BrJsndCn1f8bXcvyf5Sc4P.jpg",
+          "rating": 6.2,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "solo-por-una-noche-2026",
+          "title": "Solo por una noche (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/solo-por-una-noche-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/9LGEqZvzI7Tsosf8srwEY48rZsD.jpg",
+          "rating": 7.1,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "la-invitacion-2026",
+          "title": "La invitación (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/la-invitacion-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
+          "rating": 7.7,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "wicker-2026",
+          "title": "Wicker (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/wicker-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/ewPz6uvKrbKlQrLRi1r9NTZQLzN.jpg",
+          "rating": 7.6,
+          "year": 2026,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "mensajes-de-voz-para-isabelle-2026",
+          "title": "Mensajes de voz para Isabelle (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/mensajes-de-voz-para-isabelle-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/3nY9BG8VjuxwLLRx5BGiiuj0M71.jpg",
+          "rating": 7.1,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "el-drama-2026",
+          "title": "El drama (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/el-drama-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
+          "rating": 7.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "mutante-destino-sombrio-2024",
+          "title": "Mutante Destino sombrío (2024)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/mutante-destino-sombrio-2024/",
+          "poster": "https://image.tmdb.org/t/p/w500/lKhOLSU0XlvPVE4m0hCMuJ2fFc4.jpg",
+          "rating": 6.4,
+          "year": 2024,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "por-puro-placer-2022",
+          "title": "Por puro placer (2022)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/por-puro-placer-2022/",
+          "poster": "https://image.tmdb.org/t/p/w500/qdqRtMjN0Hx9ux58hRhfek4PGQi.jpg",
+          "rating": 6.1,
+          "year": 2023,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "solo-mio-2026",
+          "title": "Solo Mio (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/solo-mio-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/efSsZJaddeq0LOABZqpCXdMxv9P.jpg",
+          "rating": 7.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "sugar-baby",
+          "title": "Sugar Baby (2024)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/sugar-baby/",
+          "poster": "https://image.tmdb.org/t/p/w500/ykhJpu3y4Hz2PTak4rggdYrd5uR.jpg",
+          "rating": 6.8,
+          "year": 2024,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "turbulencia-en-la-oficina-2026",
+          "title": "Turbulencia en la oficina (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/turbulencia-en-la-oficina-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/46fpIuAydvL4wjGsH9zR4iLGgE0.jpg",
+          "rating": 6.5,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "no-te-olvidare-2026",
+          "title": "No te olvidaré (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/no-te-olvidare-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/mIx9KAE3DgmrGJKwIL0xjIUfkBT.jpg",
+          "rating": 7.1,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        },
+        {
+          "id": "sangre-asesina-2026",
+          "title": "Sangre asesina (2026)",
+          "type": "movie",
+          "url": "https://detodopeliculas.nu/pelicula/sangre-asesina-2026/",
+          "poster": "https://image.tmdb.org/t/p/w500/16TvbhCP8CfiGEbxcbtQLYWO6WG.jpg",
+          "rating": 7.0,
+          "year": 2026,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dorama",
+      "title": "Dorama",
+      "layout": "poster",
+      "viewAllUrl": "https://detodopeliculas.nu/genero/dorama/",
+      "itemCount": 18,
+      "items": [
+        {
+          "id": "gift",
+          "title": "GIFT",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/gift/",
+          "poster": "https://image.tmdb.org/t/p/w500/5bjdruO6jpKc4xz1PQjZudwxvYA.jpg",
+          "rating": 7.8,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E4"
+        },
+        {
+          "id": "ju-on-origenes",
+          "title": "JU-ON: Orígenes",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/ju-on-origenes/",
+          "poster": "https://image.tmdb.org/t/p/w500/zYsBFrZmJtmfL4DExrHQ22y5kkM.jpg",
+          "rating": 6.5,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        },
+        {
+          "id": "la-ballena-de-acero",
+          "title": "La ballena de acero",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-ballena-de-acero/",
+          "poster": "https://image.tmdb.org/t/p/w500/u4mxMkNt24SgNi9rl49N44htpOd.jpg",
+          "rating": 6.4,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T2·E1"
+        },
+        {
+          "id": "did-someone-happen-to-mention-me",
+          "title": "Did Someone Happen to Mention Me?",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/did-someone-happen-to-mention-me/",
+          "poster": "https://image.tmdb.org/t/p/w500/fDwpR6oVx1TsxvelEQQIXnb3zYx.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "merry-berry-love",
+          "title": "Merry Berry Love",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/merry-berry-love/",
+          "poster": "https://image.tmdb.org/t/p/w500/qzH80C1YNzucLsVJfW23RxvX9vS.jpg",
+          "rating": 9.7,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E9"
+        },
+        {
+          "id": "sai",
+          "title": "Sai",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/sai/",
+          "poster": "https://image.tmdb.org/t/p/w500/bP2ZuTtP4sG1S2DWESjnRqUNfQ3.jpg",
+          "rating": 7.7,
+          "year": null,
+          "languages": [
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        },
+        {
+          "id": "junji-ito-historias-extranas-para-noches-de-insomnio",
+          "title": "Junji Ito: Historias Extrañas para Noches de Insomnio",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/junji-ito-historias-extranas-para-noches-de-insomnio/",
+          "poster": "https://image.tmdb.org/t/p/w500/s4n0eYVWw4gqJoz93jui9VOJ904.jpg",
+          "rating": 7.7,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E10"
+        },
+        {
+          "id": "belleza-plastica",
+          "title": "Belleza plástica",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/belleza-plastica/",
+          "poster": "https://image.tmdb.org/t/p/w500/5wy9oAKgiEQBrP78p8qkoVcpVCQ.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "sx",
+          "title": "S&X",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/sx/",
+          "poster": "https://image.tmdb.org/t/p/w500/vHp5N6Tq2fzEVp7eZ7vK04SRmzM.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E7"
+        },
+        {
+          "id": "el-rostro-de-la-venganza",
+          "title": "El rostro de la venganza",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/el-rostro-de-la-venganza/",
+          "poster": "https://image.tmdb.org/t/p/w500/pN4PB0dU9rzJkuwk3RNuGg2dnjm.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E11"
+        },
+        {
+          "id": "el-hombre-vapor",
+          "title": "El Hombre Vapor",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/el-hombre-vapor/",
+          "poster": "https://image.tmdb.org/t/p/w500/r0X87BSqyiACUXUuHcDmNNx2Hm6.jpg",
+          "rating": 8.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "hit-viral",
+          "title": "Hit viral",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/hit-viral/",
+          "poster": "https://image.tmdb.org/t/p/w500/7UTSB8enoMYwXZykELHNNrCw2ND.jpg",
+          "rating": 7.5,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        },
+        {
+          "id": "la-cancion-del-samurai-3",
+          "title": "La canción del samurái",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-cancion-del-samurai-3/",
+          "poster": "https://image.tmdb.org/t/p/w500/hNvdRZQ8PvSWOv3EtguboynJKl8.jpg",
+          "rating": null,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        },
+        {
+          "id": "almas-gemelas",
+          "title": "Almas gemelas",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/almas-gemelas/",
+          "poster": "https://image.tmdb.org/t/p/w500/8ppPFQJhrc6fD6s2roCL7PTRDzX.jpg",
+          "rating": 8.3,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E8"
+        },
+        {
+          "id": "la-cancion-del-samurai-2",
+          "title": "La canción del samurái",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/la-cancion-del-samurai-2/",
+          "poster": "https://image.tmdb.org/t/p/w500/tHqekgBwxjo04Th3uUFx9vDaiZl.jpg",
+          "rating": 10.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E2"
+        },
+        {
+          "id": "te-iras-al-infierno",
+          "title": "Te irás al infierno",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/te-iras-al-infierno/",
+          "poster": "https://image.tmdb.org/t/p/w500/s5fUtnOkWGXehNjSU1oCVsQluJQ.jpg",
+          "rating": 10.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E9"
+        },
+        {
+          "id": "los-pecados-de-kujo",
+          "title": "Los pecados de Kujo",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/los-pecados-de-kujo/",
+          "poster": "https://image.tmdb.org/t/p/w500/276nOduPN10I05ajiQdoq6NQBcU.jpg",
+          "rating": 6.0,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E10"
+        },
+        {
+          "id": "el-ultimo-samurai-en-pie",
+          "title": "El último samurái en pie",
+          "type": "series",
+          "url": "https://detodopeliculas.nu/serie/el-ultimo-samurai-en-pie/",
+          "poster": "https://image.tmdb.org/t/p/w500/qEm5qyanHN1VUN3hMwh3Zg2Qnqz.jpg",
+          "rating": 8.1,
+          "year": null,
+          "languages": [
+            "LAT",
+            "SUB",
+            "CAST"
+          ],
+          "stream": {
+            "url": "",
+            "format": "hls",
+            "note": "Resolver stream desde la ficha o backend propio"
+          },
+          "latestEpisode": "T1·E6"
+        }
+      ]
+    }
+  ]
+}
